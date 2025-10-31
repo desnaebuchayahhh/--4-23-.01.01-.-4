@@ -1,0 +1,6 @@
+.registratsiya {
+  padding: 4rem 0;
+  min-height: calc(100vh - 80px);
+  display: flex;
+  align-items: center;
+}

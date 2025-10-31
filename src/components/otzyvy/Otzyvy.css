@@ -1,0 +1,134 @@
+.otzyvy {
+  padding: 2rem 0;
+  min-height: calc(100vh - 80px);
+}
+
+.otzyvy h1 {
+  text-align: center;
+  margin-bottom: 2rem;
+  text-transform: uppercase;
+  font-size: 2.5rem;
+}
+
+.review-form-section {
+  margin-bottom: 3rem;
+  text-align: center;
+}
+
+.review-form {
+  background: #111;
+  padding: 2rem;
+  border: 1px solid #333;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.review-form h3 {
+  margin-bottom: 1.5rem;
+  text-transform: uppercase;
+}
+
+.review-form .form-group {
+  margin-bottom: 1.5rem;
+  text-align: left;
+}
+
+.review-form label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.review-form select,
+.review-form textarea {
+  width: 100%;
+  padding: 12px;
+  background: #000;
+  border: 1px solid #fff;
+  color: #fff;
+  font-size: 1rem;
+  font-family: inherit;
+}
+
+.review-form select:focus,
+.review-form textarea:focus {
+  outline: none;
+  border-color: #fff;
+}
+
+.form-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.not-authorized {
+  text-align: center;
+  padding: 2rem;
+  background: #111;
+  border: 1px solid #333;
+  margin-bottom: 2rem;
+}
+
+.reviews-list h2 {
+  margin-bottom: 2rem;
+  text-transform: uppercase;
+  border-bottom: 1px solid #333;
+  padding-bottom: 0.5rem;
+}
+
+.no-reviews {
+  text-align: center;
+  padding: 3rem;
+  background: #111;
+  border: 1px solid #333;
+  opacity: 0.7;
+}
+
+.review-card {
+  background: #111;
+  padding: 1.5rem;
+  border: 1px solid #333;
+  margin-bottom: 1rem;
+}
+
+.review-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #333;
+}
+
+.reviewer-info strong {
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.rating {
+  color: #ffd700;
+  font-size: 1.2rem;
+}
+
+.review-date {
+  color: #999;
+  font-size: 0.9rem;
+}
+
+.review-comment {
+  line-height: 1.6;
+  color: #ccc;
+}
+
+@media (max-width: 768px) {
+  .review-header {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  
+  .form-actions {
+    flex-direction: column;
+  }
+}
